@@ -26,7 +26,9 @@
                     </p>
 
                     <h5 class="text-primary fw-semibold">Краткое описание</h5>
-                    <p class="mb-4">{{ event.event_description }}</p>
+                    <div class="mb-4">
+                        {{ event.event_description|linebreaks }}
+                    </div>
 
                     {% if event.event_report %}
                         <h5 class="text-primary fw-semibold">
@@ -40,7 +42,7 @@
                         </h5>
                 <div class="bg-light p-3 rounded-3 border mb-4"
                     style="max-height: 300px; overflow-y: auto;">
-                    {{ event.event_report }}
+                    {{ event.event_report|linebreaks }}
             </div>
                     {% endif %}
                     <div class="d-flex flex-wrap gap-3">
