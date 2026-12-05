@@ -42,7 +42,7 @@
                         </h5>
                 <div class="bg-light p-3 rounded-3 border mb-4"
                     style="max-height: 300px; overflow-y: auto;">
-                    {{ event.event_report }}
+                    {{ event.event_report|linebreaks }}
             </div>
                     {% endif %}
                     <div class="d-flex flex-wrap gap-3">
