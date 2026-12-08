@@ -19,14 +19,28 @@
                     <a href="tel:+79112715554" class="text-decoration-none text-dark">+7 (911) 271-55-54</a>
                 </p>
                 <p>
-                    <i class="bi bi-envelope-fill"></i>
-                    <a href="https://e.mail.ru/compose/?to=alexkorrun%40mail.ru"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-decoration-none text-dark">
+                <details class="email-choice">
+                    <summary class="text-decoration-none text-dark">
                         alexkorrun@mail.ru
-                    </a>
-                </p>
+                    </summary>
+
+                    <div class="email-choice__menu">
+                    <i class="bi bi-envelope-fill"></i>
+
+                        <a href="https://e.mail.ru/compose/?to=alexkorrun%40mail.ru"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <img src="{% static 'assets/mail-icon.png' %}" alt="" width="20">
+                            Mail.ru,
+                        </a>
+
+                        <a href="https://mail.yandex.ru/compose?mailto=mailto%3Aalexkorrun%40mail.ru"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Яндекс Почта
+                        </a>
+                    </div>
+                </details>
                 <p>
                     <i class="bi bi-geo-alt-fill"></i>
                     <a href="https://yandex.ru/maps/?text=г.%20Санкт-Петербург,%20ул.Демьяна%20Бедного,%2012,%20к.1"
