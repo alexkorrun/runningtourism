@@ -1,0 +1,41 @@
+/* Chrome, Edge, Safari */
+#content-main *::-webkit-scrollbar,
+#changelist *::-webkit-scrollbar,
+.selector *::-webkit-scrollbar,
+fieldset *::-webkit-scrollbar {
+    width: 64px !important;
+    height: 64px !important;
+}
+
+#content-main *::-webkit-scrollbar-track,
+#changelist *::-webkit-scrollbar-track,
+.selector *::-webkit-scrollbar-track,
+fieldset *::-webkit-scrollbar-track {
+    background: #e9ecef;
+    border-radius: 16px;
+}
+
+#content-main *::-webkit-scrollbar-thumb,
+#changelist *::-webkit-scrollbar-thumb,
+.selector *::-webkit-scrollbar-thumb,
+fieldset *::-webkit-scrollbar-thumb {
+    background: #adb5bd;
+    border-radius: 16px;
+    border: 5px solid #e9ecef;
+}
+
+#content-main *::-webkit-scrollbar-thumb:hover,
+#changelist *::-webkit-scrollbar-thumb:hover,
+.selector *::-webkit-scrollbar-thumb:hover,
+fieldset *::-webkit-scrollbar-thumb:hover {
+    background: #6c757d;
+}
+
+/* Firefox */
+#content-main *,
+#changelist *,
+.selector *,
+fieldset * {
+    scrollbar-width: thick;
+    scrollbar-color: #adb5bd #e9ecef;
+}

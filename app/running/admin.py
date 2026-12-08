@@ -19,8 +19,13 @@ class EventAdmin(admin.ModelAdmin):
 
 @admin.register(Feedback)
 class FeedbackAdmin(admin.ModelAdmin):
-    list_display = ("name", "phone")
+    list_display = ("name", "phone", "formatted_created_at")
     search_fields = ("name", "phone")
+    readonly_fields = ("created_at",)
+
+    @admin.display(description="Дата заявки", ordering="created_at")
+    def formatted_created_at(self, obj):
+        return obj.created_at.strftime("%d-%m-%Y %H:%M") if obj.created_at else "—"
 
 
 admin.site.site_title = "Админ-панель сайта Беговой Туризм"
