@@ -1,29 +1,24 @@
-#hero .hero-content,
-#hero .hero-content h1,
-#hero .hero-content p {
-    color: #0d6efd !important;
-    -webkit-text-fill-color: #0d6efd !important;
-    -webkit-text-stroke: 0.4px rgba(255, 255, 255, 0.8);
-
-    text-shadow:
-        0 1px 2px rgba(255, 255, 255, 0.9),
-        0 3px 8px rgba(0, 0, 0, 0.55),
-        0 0 18px rgba(13, 110, 253, 0.25);
-
-    opacity: 1 !important;
-}
-
-/* Заголовок — выразительнее */
+/* Заголовок */
 #hero .hero-content h1 {
-    letter-spacing: 0.5px;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
     font-weight: 800;
+    letter-spacing: 0.5px;
 }
 
-/* Подзаголовок — легче и аккуратнее */
+/* Подзаголовок */
 #hero .hero-content p {
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
     font-weight: 600;
     letter-spacing: 0.3px;
 }
+
+#hero .hero-content,
+#hero .hero-content h1,
+#hero .hero-content p {
+   color: #060aef !important;
+    -webkit-text-fill-color: #060aef !important;
+}
+
 
 
 .custom-scroll::-webkit-scrollbar {
