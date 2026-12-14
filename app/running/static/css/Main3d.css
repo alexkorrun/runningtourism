@@ -7,8 +7,8 @@
 
 /* Подзаголовок */
 #hero .hero-content p {
-    font-size: clamp(1.7rem, 2.8vw, 2.6rem);
-    font-weight: 800;
+    font-size: clamp(1.7rem, 2.8vw, 2.5rem);
+    font-weight: 600;
     letter-spacing: 0.3px;
 }
 
