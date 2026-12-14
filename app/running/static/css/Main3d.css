@@ -7,8 +7,8 @@
 
 /* Подзаголовок */
 #hero .hero-content p {
-    font-size: clamp(1.3rem, 2.5vw, 2rem);
-    font-weight: 600;
+    font-size: clamp(1.7rem, 2.8vw, 2.6rem);
+    font-weight: 800;
     letter-spacing: 0.3px;
 }
 
@@ -162,5 +162,15 @@ footer .footer-flex {
         margin: 3px;
         padding: 6px 12px;
         font-size: 0.8rem;
+    }
+}
+
+
+/* Маленькие мобильные устройства */
+@media screen and (max-width: 420px) {
+    #hero .hero-content h1,
+    #hero .hero-content p {
+        position: relative;
+        top: 117px;
     }
 }
